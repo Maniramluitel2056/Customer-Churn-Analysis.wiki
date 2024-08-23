@@ -1,3 +1,5 @@
+# Directory Structure
+
 This page provides an overview of the directory structure for the Customer Journey Analyst project. Understanding the layout of the project files and folders is essential for navigating the repository and contributing effectively.
 
 ## Root Directory
@@ -22,6 +24,8 @@ Customer-Churn-Analysis/
 ├── environment.yml
 ├── LICENSE
 ├── README.md
+
+```
 
 
 
