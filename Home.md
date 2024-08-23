@@ -37,4 +37,4 @@ To get started with the project, you can clone the repository and follow the ins
 
 ## Contact
 
-If you have any questions or suggestions regarding this project, feel free to reach out through the Issues section or contact the project maintainer.
+If you have any questions or suggestions regarding this project, feel free to reach out through the Issues section or contact the project manager.
