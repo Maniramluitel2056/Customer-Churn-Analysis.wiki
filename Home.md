@@ -27,9 +27,10 @@ This wiki is organized into several key sections to help you navigate through th
 - [Data Processing and Feature Engineering](Data-Processing-and-Feature-Engineering): Overview of data preprocessing steps and feature engineering techniques.
 - [Clustering Analysis](Clustering-Analysis): Description of clustering methodologies used in the project.
 - [Predictive Modeling](Predictive-Modeling): Insights into the predictive models developed for customer churn analysis.
+- [Documentation](Documentation): Access to detailed documentation for each team member's contributions.
 - [Results and Reporting](Results-and-Reporting): Summary of findings, with visualizations and interpretations.
-- [Contributing](Contributing): Guidelines for contributing to the project. *(Optional)*
-- [References](References): External resources and references used throughout the project. *(Optional)*
+- [Contributing](Contributing): Guidelines for contributing to the project.
+- [References](References): External resources and references used throughout the project.
 
 ## Getting Started
 
