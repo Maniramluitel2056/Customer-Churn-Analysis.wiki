@@ -2,17 +2,22 @@
 
 # Exploratory Data Analysis (EDA) Report
 
-**Prepared by:**  
-Bhavesh Chaudhary
+**Project Title:** Customer Churn Analysis for Telecommunication Company
 
-**Date:**  
-August 1, 2024
+**Project Sponsor:** Doris Lee, CEO of Advanced Consultant Services
 
-**Role:**  
-Data Engineer
+**Project Manager:** Maniram Luitel
 
-**Stakeholder:**  
-Doris Lee, CEO, Advanced Consultant Service
+
+**Project Start Date:** July 1, 2024
+
+**Expected Project End Date:** September 15, 2024
+
+**Prepared by:** Bhavesh Chaudhary
+
+**Date:** August 01, 2024
+
+**Role:** Data Engineer
 
 </div>
 
